@@ -1,0 +1,46 @@
+[*.cs]
+dotnet_naming_rule.locals_underscore.symbols = locals
+dotnet_naming_rule.locals_underscore.style = underscore_camel_case
+dotnet_naming_rule.locals_underscore.severity = suggestion
+dotnet_naming_symbols.locals.applicable_kinds = local
+dotnet_naming_style.underscore_camel_case.required_prefix = _
+dotnet_naming_style.underscore_camel_case.capitalization = camel_case
+dotnet_naming_rule.local_constants.symbols = local_constants
+dotnet_naming_rule.local_constants.style = upper_case
+dotnet_naming_rule.local_constants.severity = suggestion
+dotnet_naming_symbols.local_constants.applicable_kinds = local
+dotnet_naming_symbols.local_constants.required_modifiers = const
+dotnet_naming_style.upper_case.capitalization = all_upper
+dotnet_naming_style.upper_case.word_separator = _
+
+dotnet_naming_rule.field_constants.symbols = field_constants
+dotnet_naming_rule.field_constants.style = upper_case
+dotnet_naming_rule.field_constants.severity = suggestion
+dotnet_naming_symbols.field_constants.applicable_kinds = field
+dotnet_naming_symbols.field_constants.required_modifiers = const
+
+dotnet_naming_rule.private_fields.symbols = private_fields
+dotnet_naming_rule.private_fields.style = underscore_camel_case
+dotnet_naming_rule.private_fields.severity = suggestion
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+
+dotnet_naming_rule.parameters.symbols = parameters
+dotnet_naming_rule.parameters.style = camel_case
+dotnet_naming_rule.parameters.severity = suggestion
+dotnet_naming_symbols.parameters.applicable_kinds = parameter
+
+dotnet_naming_rule.interfaces.symbols = interfaces
+dotnet_naming_rule.interfaces.style = interface_pascal
+dotnet_naming_rule.interfaces.severity = suggestion
+dotnet_naming_symbols.interfaces.applicable_kinds = interface
+
+dotnet_naming_rule.types_and_members.symbols = types_and_members
+dotnet_naming_rule.types_and_members.style = pascal_case
+dotnet_naming_rule.types_and_members.severity = suggestion
+dotnet_naming_symbols.types_and_members.applicable_kinds = class, struct, enum, delegate, property, method
+
+dotnet_naming_style.camel_case.capitalization = camel_case
+dotnet_naming_style.pascal_case.capitalization = pascal_case
+dotnet_naming_style.interface_pascal.required_prefix = I
+dotnet_naming_style.interface_pascal.capitalization = pascal_case

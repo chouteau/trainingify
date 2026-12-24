@@ -362,3 +362,5 @@ MigrationBackup/
 FodyWeavers.xsd
 /deploy
 deploy/*.zip
+
+**/appsettings.local.json
